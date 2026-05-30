@@ -1,0 +1,54 @@
+﻿name: flutter_enterprise
+description: Flutter Enterprise Architecture Template with Clean Architecture & BLoC
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^9.0.0
+  equatable: ^2.0.7
+
+  # Dependency Injection
+  get_it: ^8.0.0
+  injectable: ^2.5.0
+
+  # Networking
+  dio: ^5.8.0
+
+  # Local Storage & Security
+  flutter_secure_storage: ^9.2.4
+
+  # Routing
+  go_router: ^15.1.0
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+  # Data Classes & Serialization
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # Utilities
+  intl: ^0.20.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Code Generation
+  build_runner: ^2.4.14
+  injectable_generator: ^2.6.3
+  freezed: ^2.5.7
+  json_serializable: ^6.9.4
+
+flutter:
+  uses-material-design: true
